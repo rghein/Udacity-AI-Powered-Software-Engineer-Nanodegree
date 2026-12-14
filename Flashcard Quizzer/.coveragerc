@@ -1,0 +1,9 @@
+[run]
+source = .
+omit =
+    tests/*
+    venv/*
+    env/*
+
+[report]
+fail_under = 81
